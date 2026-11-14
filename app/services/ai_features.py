@@ -110,8 +110,7 @@ _active_groq_model: str | None = None
 GROQ_KEYS = KeyRotator("GROQ_API_KEYS", ("GROQ_API_KEY",))
 GROQ_CHAT_FALLBACK_MODELS = (
     "qwen/qwen3.8-27b",
-    "qwen/qwen3.6-27b",
-    "groq/compound-mini",
+    "openai/gpt-oss-20b",
 )
 
 
